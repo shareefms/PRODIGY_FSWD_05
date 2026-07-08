@@ -1,0 +1,14 @@
+.create-post-title {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+}
+
+.create-post textarea {
+  border: none;
+  background: var(--bg);
+  padding: 12px;
+}
+
+.create-post textarea:focus {
+  box-shadow: none;
+}
